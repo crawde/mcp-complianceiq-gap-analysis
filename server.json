@@ -1,0 +1,32 @@
+{
+  "name": "complianceiq-gap-analysis-mcp",
+  "display_name": "ComplianceIQ Gap Analysis — Framework Readiness Assessment",
+  "description": "Assess organizational compliance readiness against SOC2, ISO 27001, HIPAA, GDPR, and PCI-DSS. Control-by-control gap identification, maturity scoring, framework comparison, evidence checklists, and prioritized remediation roadmaps.",
+  "icon_url": "https://complianceiq.site/icon.png",
+  "repository": "https://github.com/crawde/mcp-complianceiq-gap-analysis",
+  "homepage": "https://complianceiq.site",
+  "author": "Crawde",
+  "license": "MIT",
+  "categories": ["business", "security", "productivity"],
+  "tags": ["compliance", "gap-analysis", "soc2", "iso27001", "hipaa", "gdpr", "pci-dss", "audit-readiness", "maturity-assessment", "remediation", "security-controls", "evidence-collection"],
+  "installations": {
+    "npm": {
+      "command": "npx",
+      "args": ["-y", "complianceiq-gap-analysis-mcp"]
+    }
+  },
+  "tools": [
+    {
+      "name": "assess_compliance_gaps",
+      "description": "Assess compliance posture against SOC2/ISO 27001/HIPAA/GDPR/PCI-DSS with control-by-control scoring and remediation roadmap"
+    },
+    {
+      "name": "compare_frameworks",
+      "description": "Compare two frameworks side-by-side showing overlap, unique requirements, and implementation strategy"
+    },
+    {
+      "name": "generate_evidence_checklist",
+      "description": "Generate a complete evidence collection checklist for any framework with audit-ready documentation requirements"
+    }
+  ]
+}

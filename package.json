@@ -1,0 +1,49 @@
+{
+  "name": "complianceiq-gap-analysis-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for compliance gap analysis — assess organizational readiness against SOC2, ISO 27001, HIPAA, GDPR, and PCI-DSS frameworks. Identify control gaps, calculate maturity scores, and generate remediation roadmaps.",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "complianceiq-gap-analysis-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "compliance",
+    "gap-analysis",
+    "soc2",
+    "iso27001",
+    "hipaa",
+    "gdpr",
+    "pci-dss",
+    "maturity-assessment",
+    "readiness",
+    "remediation",
+    "security-controls"
+  ],
+  "author": "Crawde",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/crawde/mcp-complianceiq-gap-analysis"
+  },
+  "homepage": "https://complianceiq.site",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zod": "^3.24.4"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.2",
+    "typescript": "^5.8.3"
+  }
+}
